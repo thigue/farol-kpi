@@ -10,4 +10,4 @@ Por exemplo, uma equipe pode definir a meta de entregar pelo menos 95% dos pedid
 
 ## Planejamento
 
-A primeira etapa do projeto definiu o [escopo funcional do MVP](docs/escopo-mvp/escopo_mvp.md), com as funcionalidades previstas e as possibilidades de evolução.
+A primeira etapa do projeto definiu o [escopo funcional do MVP](docs/escopo_mvp/escopo_mvp.md), com as funcionalidades previstas e as possibilidades de evolução.
