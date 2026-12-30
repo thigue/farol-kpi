@@ -1,13 +1,15 @@
 # Escopo funcional do MVP
 
-[Voltar ao Farol KPI](../README.md) · [Requisitos do MVP](requisitos.md)
+[Farol KPI](../README.md) > Escopo funcional do MVP
 
-| Funcionalidade | Primeira versão | Evolução |
-| --- | --- | --- |
-| Indicadores e metas | Criar indicadores, definir um ou mais responsáveis, unidade, periodicidade e prazo de lançamento em dias corridos. Vincular metas por período. | Importação de indicadores por CSV. |
-| Dashboard | Filtrar por período, área e responsável. Mostrar resultado, meta, evolução e pendências. | - |
-| Exportação | Gerar Excel para uma meta ou grupo de metas e CSV para análise em ferramentas de BI. | - |
-| Notificações | Avisar o responsável no sistema quando o prazo estiver próximo, o lançamento atrasar ou o resultado ficar fora da meta. | Enviar por e-mail e permitir configurar a frequência. |
-| Autorizações | Dois perfis fixos. O administrador tem acesso total. O responsável administra apenas os indicadores atribuídos a ele. | Criar o perfil de gestor com acesso à própria área e o de visualizador com acesso à consulta e à exportação de indicadores autorizados. |
-| Preenchimento | Registrar resultados manualmente. O administrador e os responsáveis pelo indicador podem corrigir resultados após o vencimento com justificativa. | Importar resultados em lote por CSV. |
-| Histórico de alterações | — | Consultar quem alterou metas, prazos, resultados e responsáveis, quando e quais valores mudaram. |
+| Funcionalidade | MVP |
+| --- | --- |
+| Acessos | Cadastro com indicação de área, tela de espera e aprovação pelo administrador. Perfis de administrador master, gestor de área, responsável e visualizador por área ou geral. |
+| Indicadores e períodos | Cadastro pelo gestor da área ou pelo administrador, com um ou mais responsáveis. Configuração de meses completos ou intervalos em dias na tela do indicador. Resultados numéricos ou percentuais. |
+| Metas e prazos | Meta opcional por período, expressa como valor máximo esperado. O fim do período define o prazo de lançamento e o limite para editar a meta. A interpretação cabe ao usuário. |
+| Resultados | Lançamento manual de um resultado por indicador e período. Lançamentos e correções após o vencimento recebem a indicação de atraso. |
+| Dashboard | Filtros por período, área e responsável. Exibição de resultado, meta e situação do lançamento conforme o acesso do usuário. |
+| Notificações | Avisos no indicador quando faltar resultado e o vencimento estiver a até um dia de distância ou já tiver passado. |
+| Exportação | Excel e CSV para todos os perfis, com os dados autorizados da tabela filtrada, incluindo indicadores sem meta. |
+
+Após o MVP, a proposta é permitir a configuração de outros formatos de resultado.
