@@ -26,7 +26,6 @@
 
 | ID | Regra | Comportamento esperado |
 | :--- | :--- | :--- |
-
 | RN-01 | Vigência | Cada indicador tem no máximo uma meta por período. A vigência começa no início do primeiro período e termina no fim do último. A periodicidade mensal usa meses completos. A periodicidade em dias permite escolher um intervalo de um ou mais dias corridos. De 1º a 25 de março, por exemplo, há um único período de 25 dias. |
 | RN-02 | Alteração de periodicidade | A mudança vale para o período em curso e os futuros. Os períodos já encerrados permanecem intactos. Para antecipar o fim de março para o dia 25, o gestor muda a periodicidade para dias e configura o intervalo de 1º a 25 de março. O prazo e o limite de edição da meta passam para o dia 25. Se a mudança ocorrer no dia 28, a meta fica bloqueada imediatamente. O resultado já registrado mantém sua classificação até a próxima gravação. |
 | RN-03 | Indicador sem meta | O sistema aceita lançamentos sem meta vigente. O dashboard exibe o valor e a indicação **Sem meta**. |
