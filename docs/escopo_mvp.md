@@ -4,7 +4,7 @@
 
 | Funcionalidade | MVP |
 | --- | --- |
-| Acessos | Cadastro com indicação de área, tela de espera e aprovação pelo administrador. Perfis de administrador master, gestor de área, responsável e visualizador por área ou geral. |
+| Acessos | Contas criadas pelo administrador. Login por nome de usuário e senha. Perfis de administrador master, gestor, responsável e visualizador por área ou geral. O acesso geral pode coexistir com permissões locais. |
 | Indicadores e períodos | Cadastro pelo gestor da área ou pelo administrador, com um ou mais responsáveis. Configuração de meses completos ou intervalos em dias na tela do indicador. Resultados numéricos ou percentuais. |
 | Metas e prazos | Meta opcional por período, expressa como valor máximo esperado. O fim do período define o prazo de lançamento e o limite para editar a meta. A interpretação cabe ao usuário. |
 | Resultados | Lançamento manual de um resultado por indicador e período. Lançamentos e correções após o vencimento recebem a indicação de atraso. |

@@ -1,4 +1,4 @@
-# Farol KPI — Requisitos do MVP
+# Requisitos do MVP
 
 [Farol KPI](../README.md) > Requisitos do MVP
 
@@ -6,7 +6,7 @@
 
 | ID | Funcionalidade | Comportamento esperado |
 | :--- | :--- | :--- |
-| RF-01 | Administrar acessos | No primeiro acesso, o usuário cria uma conta e informa sua área ou escolhe Geral. O sistema grava a conta com o status **Aguardando autorização** e redireciona o usuário para a tela de espera. Na tela de administração de acessos, o administrador pode ajustar a área e aprovar a conta como visualizador. O administrador distribui os perfis. O gestor pode promover um visualizador da própria área a responsável. |
+| RF-01 | Administrar acessos | O administrador cria contas, define o login, atribui perfis e áreas e pode desativar contas ou redefinir senhas. O usuário entra com login e senha e troca a senha temporária no primeiro acesso. O gestor pode atribuir o perfil de responsável a um visualizador da própria área. |
 | RF-02 | Cadastrar indicadores | O gestor cadastra indicadores da própria área. O administrador pode cadastrá-los em qualquer área. O cadastro inclui nome, área, unidade de medida, formato numérico ou percentual, periodicidade e um ou mais períodos. Na configuração do indicador, o usuário pode acrescentar períodos e consultar seus prazos. |
 | RF-03 | Atribuir responsáveis | O gestor atribui um ou mais responsáveis a cada indicador da própria área. O administrador pode fazer essa atribuição em qualquer área. |
 | RF-04 | Definir metas | O gestor define uma meta opcional para cada período dos indicadores da própria área. O administrador pode fazê-lo em qualquer área. O prazo de lançamento e o limite para editar a meta coincidem com o fim do período. |
@@ -20,7 +20,7 @@
 - **Administrador (master)** — administra contas, perfis e indicadores de todas as áreas.
 - **Gestor** — administra os indicadores da própria área e atribui o perfil de responsável a usuários dessa área.
 - **Responsável** — acompanha os indicadores atribuídos a ele, registra e corrige resultados.
-- **Visualizador** — consulta o dashboard da área confirmada na aprovação da conta. A área **Geral** concede acesso ao dashboard de todas as áreas como visualizador master.
+- **Visualizador** — consulta e exporta dados das áreas autorizadas. O visualizador geral acessa todas as áreas e pode acumular permissões de gestor ou responsável em áreas específicas.
 
 ## Regras de negócio
 
